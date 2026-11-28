@@ -1,0 +1,29 @@
+name: ToubseCore
+version: 4.0.0
+main: de.toubse.toubsecore.ToubseCore
+api-version: '26.3'
+description: Toubse SMP Core - BLACKOUT EDITION
+authors: [Tobi]
+commands:
+  menu: {description: Oeffnet das Rang Menue}
+  rang: {description: Oeffnet das Rang Menue}
+  spawn: {description: Zum Spawn}
+  setspawn: {description: Spawn setzen}
+  taler: {description: Taler anzeigen}
+  pay: {description: Taler senden}
+  setrank: {description: Staff Rang setzen}
+  team: {description: Team System}
+  claim: {description: Claim System}
+  home: {description: Home}
+  sethome: {description: Home setzen}
+  delhome: {description: Home loeschen}
+  tpa: {description: TPA}
+  tpaccept: {description: TPA annehmen}
+  tpdeny: {description: TPA ablehnen}
+  warp: {description: Warp}
+  setwarp: {description: Warp setzen}
+  balance: {description: Balance}
+permissions:
+  toubse.setspawn: {default: op}
+  toubse.setrank: {default: op}
+  smp.admin: {default: op}

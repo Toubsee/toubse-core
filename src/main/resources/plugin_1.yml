@@ -1,0 +1,40 @@
+name: ToubseCore
+version: 3.0.0
+main: de.toubse.toubsecore.ToubseCore
+api-version: '1.21'
+description: Toubse SMP Core BLACKOUT v3
+commands:
+  menu: {description: menu}
+  rang: {description: rang}
+  ranks: {description: ranks}
+  spawn: {description: spawn}
+  setspawn: {description: setspawn}
+  taler: {description: taler}
+  pay: {description: pay}
+  setrank: {description: setrank}
+  team: {description: team}
+  claim: {description: claim}
+  home: {description: home}
+  sethome: {description: sethome}
+  delhome: {description: delhome}
+  homes: {description: homes}
+  tpa: {description: tpa}
+  tpaccept: {description: tpaccept}
+  tpdeny: {description: tpdeny}
+  warp: {description: warp}
+  setwarp: {description: setwarp}
+  delwarp: {description: delwarp}
+  balance: {description: balance}
+  feed: {description: feed}
+  heal: {description: heal}
+  fly: {description: fly}
+  workbench: {description: workbench}
+  enderchest: {description: enderchest}
+  kit: {description: kit}
+  daily: {description: daily}
+  shop: {description: shop}
+  perks: {description: perks}
+permissions:
+  toubse.setspawn: {default: op}
+  toubse.setrank: {default: op}
+  smp.admin: {default: op}
